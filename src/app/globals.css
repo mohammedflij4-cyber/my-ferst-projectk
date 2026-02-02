@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gold: #d4af37;
+  --gold-light: #f5e6c8;
+  --black: #0a0a0a;
+  --black-soft: #141414;
+}
+
+body {
+  background: var(--black);
+  color: var(--gold-light);
+}
+
+/* Subtle gold gradient text */
+.gold-gradient {
+  background: linear-gradient(135deg, #d4af37 0%, #f5e6c8 50%, #d4af37 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Navbar glass effect */
+.navbar-glass {
+  background: rgba(10, 10, 10, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+/* Photo frame glow */
+.photo-glow {
+  box-shadow: 0 0 40px rgba(212, 175, 55, 0.25),
+    0 0 80px rgba(212, 175, 55, 0.1),
+    inset 0 0 60px rgba(212, 175, 55, 0.05);
+}
